@@ -1,7 +1,7 @@
 # pythound Documentation
 
 ## Classes
-* [Player](Page#Player) 
+* [Player](Documentation#Player) 
 * Sound
 * FFPLAY_Settings
 
