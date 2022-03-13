@@ -1,9 +1,9 @@
 # pythound Documentation
 
 ## Classes
-* [Player](Documentation#Player) 
-* [Sound](Documentation#Sound) 
-* [FFPLAY_Settings](Documentation#FFPLAY_Settings) 
+* [Player](Documentation#class-Player) 
+* [Sound](Documentation#class-Sound) 
+* [FFPLAY_Settings](Documentation#class-FFPLAY_Settings) 
 
 ### class Player
 
