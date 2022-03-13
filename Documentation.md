@@ -2,7 +2,11 @@
 
 ## Classes
 * [Player](Documentation#Player) 
-* Sound
-* FFPLAY_Settings
+* [Sound](Documentation#Sound) 
+* [FFPLAY_Settings](Documentation#FFPLAY_Settings) 
 
-### Player
+### class Player
+
+### class Sound
+
+### class FFPLAY_Settings
